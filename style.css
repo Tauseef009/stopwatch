@@ -1,0 +1,22 @@
+.timer{
+    font-size: 100px;
+
+}
+.stopwatch{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    
+
+}
+button{
+    margin: 20px;
+    font-size: 30px;
+    padding: 20px 30px;
+
+}
+body{
+    background-color:black ;
+    color: aliceblue;
+}
